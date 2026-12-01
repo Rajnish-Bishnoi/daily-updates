@@ -1,8 +1,8 @@
 ## 🌞 Daily Update
 
-**Date (UTC):** 2026-11-30 00:35:17 UTC
-**Date (IST):** 2026-11-30 06:05:17 IST
+**Date (UTC):** 2026-12-01 08:38:19 UTC
+**Date (IST):** 2026-12-01 14:08:19 IST
 
-💡 *Quote of the day:* Be better than yesterday.
+💡 *Quote of the day:* Code is like humor. When you have to explain it, it’s bad.
 
-🛠️ Coding tip: Comment only complex logic.
+🛠️ Coding tip: Practice debugging daily.
